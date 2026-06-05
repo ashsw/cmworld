@@ -257,7 +257,7 @@ body{
     display:grid;
 
     grid-template-columns:
-    repeat(5,1fr);
+    repeat(3,1fr);
 
     gap:18px;
 
@@ -356,8 +356,8 @@ body{
 
     position:absolute;
 
-    top:22px;
-    right:22px;
+    top:12px;
+    right:12px;
 
     background:#dff2e8;
 
@@ -383,7 +383,9 @@ body{
 
     color:#777;
 
-    margin-bottom:22px;
+    margin-bottom:12px;
+
+    font-size:14px;
 
 }
 
@@ -458,6 +460,11 @@ body{
     background:var(--lightgreen);
 
     color:var(--green);
+
+    border:2px solid #dceee6;
+
+    box-shadow:
+    0 8px 20px rgba(61,116,104,.08);
 
 }
 
@@ -664,7 +671,8 @@ body{
 .flow-grid,
 .plan-grid{
 
-    grid-template-columns:1fr;
+    grid-template-columns:
+    repeat(2,1fr);
 
 }
 
@@ -758,10 +766,10 @@ L
 
 <div class="flow-grid">
 
-<div class="flow-card active">
+<div class="flow-card active" data-flow="100G">
 
 <h4>
-180G
+100G
 </h4>
 
 <p>
@@ -770,22 +778,22 @@ L
 
 </div>
 
-<div class="flow-card">
+<div class="flow-card" data-flow="200G">
 
 <h4>
-400G
+200G
 </h4>
 
 <p>
-流畅观影
+家庭影音
 </p>
 
 </div>
 
-<div class="flow-card">
+<div class="flow-card" data-flow="400G">
 
 <h4>
-600G
+400G
 </h4>
 
 <p>
@@ -794,33 +802,10 @@ L
 
 </div>
 
-<div class="flow-card">
-
-<h4>
-1T
-</h4>
-
-<p>
-高频高速
-</p>
-
-</div>
-
-<div class="flow-card">
-
-<h4>
-4T
-</h4>
-
-<p>
-企业需求
-</p>
-
 </div>
 
 </div>
 
-</div>
 
 <!-- 套餐 -->
 
@@ -840,7 +825,7 @@ L
 
 <div class="plan-grid">
 
-<div class="plan-card">
+<div class="plan-card" data-plan="month">
 
 <h4>
 月度套餐
@@ -851,7 +836,13 @@ L
 </div>
 
 <div class="price">
-¥35 <span>/月</span>
+<span id="month-price">
+
+¥35
+
+</span>
+
+<span>/月</span>
 </div>
 
 <ul class="plan-list">
@@ -864,7 +855,39 @@ L
 
 </div>
 
-<div class="plan-card active">
+
+<div class="plan-card" data-plan="quarter">
+
+<h4>
+季度套餐
+</h4>
+
+<div class="plan-sub">
+专属团队网络
+</div>
+
+<div class="price">
+<span id="quarter-price">
+
+¥99
+
+</span>
+
+<span>/季度</span>
+</div>
+
+<ul class="plan-list">
+
+<li>✔ 企业级高速专线</li>
+<li>✔ 独立优化线路</li>
+<li>✔ 专属客服支持</li>
+
+</ul>
+
+</div>
+
+
+<div class="plan-card active" data-plan="year">
 
 <div class="badge">
 最受欢迎
@@ -879,7 +902,13 @@ L
 </div>
 
 <div class="price">
-¥258 <span>/年</span>
+<span id="year-price">
+
+¥288
+
+</span>
+
+<span>/年</span>
 </div>
 
 <ul class="plan-list">
@@ -893,7 +922,7 @@ L
 
 </div>
 
-<div class="plan-card">
+<div class="plan-card" data-plan="2year">
 
 <h4>
 两年套餐
@@ -904,7 +933,13 @@ L
 </div>
 
 <div class="price">
-¥500 <span>/两年</span>
+<span id="twoyear-price">
+
+¥500
+
+</span>
+
+<span>/两年</span>
 </div>
 
 <ul class="plan-list">
@@ -918,29 +953,6 @@ L
 
 </div>
 
-<div class="plan-card">
-
-<h4>
-企业套餐
-</h4>
-
-<div class="plan-sub">
-专属团队网络
-</div>
-
-<div class="price">
-¥999 <span>/年</span>
-</div>
-
-<ul class="plan-list">
-
-<li>✔ 企业级高速专线</li>
-<li>✔ 独立优化线路</li>
-<li>✔ 专属客服支持</li>
-
-</ul>
-
-</div>
 
 </div>
 
@@ -988,23 +1000,23 @@ placeholder="输入优惠码"
 <div class="pay-grid">
 
 <div class="pay-item active">
-支付宝
+💬支付宝
 </div>
 
 <div class="pay-item">
-微信支付
+💚微信支付
+</div>
+ 
+<div class="pay-item">
+🍎Apple Pay
+</div>
+
+ <div class="pay-item">
+₮USDT
 </div>
 
 <div class="pay-item">
-Apple Pay
-</div>
-
-<div class="pay-item">
-USDT
-</div>
-
-<div class="pay-item">
-银联卡
+💳银联卡
 </div>
 
 </div>
@@ -1029,7 +1041,7 @@ USDT
 套餐
 </span>
 
-<span>
+<span id="summary-plan">
 年度套餐
 </span>
 
@@ -1041,8 +1053,8 @@ USDT
 流量
 </span>
 
-<span>
-180G
+<span id="summary-flow">
+100G
 </span>
 
 </div>
@@ -1079,8 +1091,8 @@ USDT
 总计
 </div>
 
-<div class="total-price">
-¥258
+<div class="total-price" id="total-price">
+¥288
 </div>
 
 </div>
@@ -1107,6 +1119,166 @@ USDT
 </div>
 
 </div>
+
+<!-- JavaScript -->
+<script>
+const prices = {
+
+    "100G":{
+
+        month:35,
+        quarter:99,
+        year:288,
+        "2year":500
+
+    },
+
+    "200G":{
+
+        month:55,
+        quarter:159,
+        year:399,
+        "2year":888
+
+    },
+
+    "400G":{
+
+        month:99,
+        quarter:288,
+        year:688,
+        "2year":1500
+
+    }
+
+};
+
+let currentFlow = "100G";
+let currentPlan = "year";
+
+const flowCards =
+document.querySelectorAll(".flow-card");
+
+const planCards =
+document.querySelectorAll(".plan-card");
+
+function updatePrice(){
+
+    const price =
+    prices[currentFlow][currentPlan];
+
+    document.getElementById(
+        "summary-flow"
+    ).innerText =
+    currentFlow;
+
+    const planNames = {
+
+        month:"月度套餐",
+        quarter:"季度套餐",
+        year:"年度套餐",
+        "2year":"两年套餐"
+
+    };
+
+    document.getElementById(
+        "summary-plan"
+    ).innerText =
+    planNames[currentPlan];
+
+    document.getElementById(
+        "total-price"
+    ).innerText =
+    "¥" + price;
+    document.getElementById(
+    "month-price"
+    ).innerText =
+    "¥" + prices[currentFlow].month;
+
+    document.getElementById(
+        "quarter-price"
+    ).innerText =
+    "¥" + prices[currentFlow].quarter;
+
+    document.getElementById(
+        "year-price"
+    ).innerText =
+    "¥" + prices[currentFlow].year;
+
+    document.getElementById(
+        "twoyear-price"
+    ).innerText =
+    "¥" + prices[currentFlow]["2year"];
+}
+
+flowCards.forEach(card=>{
+
+    card.addEventListener(
+        "click",
+        ()=>{
+
+            flowCards.forEach(
+                c=>c.classList.remove("active")
+            );
+
+            card.classList.add("active");
+
+            currentFlow =
+            card.dataset.flow;
+
+            updatePrice();
+
+        }
+    );
+
+});
+
+planCards.forEach(card=>{
+
+    card.addEventListener(
+        "click",
+        ()=>{
+
+            planCards.forEach(
+                c=>c.classList.remove("active")
+            );
+
+            card.classList.add("active");
+
+            currentPlan =
+            card.dataset.plan;
+
+            updatePrice();
+
+        }
+    );
+
+});
+
+const payItems =
+document.querySelectorAll(".pay-item");
+
+payItems.forEach(item=>{
+
+    item.addEventListener(
+        "click",
+        ()=>{
+
+            payItems.forEach(
+                p=>p.classList.remove("active")
+            );
+
+            item.classList.add("active");
+
+        }
+    );
+
+});
+
+
+updatePrice();
+
+</script>
 
 </body>
 

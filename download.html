@@ -234,17 +234,23 @@ body{
 
 .code-box{
 
-    background:#f6f8f7;
+    background:#f8fbfa;
 
-    padding:16px;
+    border:1px solid rgba(61,116,104,.08);
 
-    border-radius:18px;
+    padding:18px 22px;
 
-    margin:16px 0;
+    border-radius:20px;
 
-    font-family:monospace;
+    margin:18px 0;
 
-    overflow:auto;
+    color:#3d7468;
+
+    font-weight:600;
+
+    font-family:
+    "SF Pro Display",
+    sans-serif;
 
 }
 
@@ -299,10 +305,18 @@ body{
 
 .doc-block{
 
-    padding:40px 0;
+    padding:50px;
 
-    border-bottom:
-    1px solid rgba(0,0,0,.06);
+    margin-bottom:28px;
+
+    border:none;
+
+    border-radius:32px;
+
+    background:#fff;
+
+    box-shadow:
+    0 10px 30px rgba(0,0,0,.04);
 
     transition:.3s;
 
@@ -310,7 +324,11 @@ body{
 
 .doc-block:hover{
 
-    transform:translateX(6px);
+    transform:
+    translateY(-4px);
+
+    box-shadow:
+    0 20px 50px rgba(0,0,0,.06);
 
 }
 
@@ -322,25 +340,32 @@ body{
 
 .step-number{
 
-    width:56px;
-    height:56px;
+    width:64px;
+    height:64px;
 
     display:flex;
     align-items:center;
     justify-content:center;
 
-    border-radius:18px;
+    border-radius:22px;
 
-    background:var(--lightgreen);
+    background:
+    linear-gradient(
+        135deg,
+        #edf6f1,
+        #f8fbfa
+    );
 
-    color:var(--green);
+    color:#3d7468;
 
-    font-size:18px;
+    font-size:20px;
 
     font-weight:700;
 
     box-shadow:
-    0 8px 20px rgba(61,116,104,.08);
+    0 10px 30px rgba(61,116,104,.10);
+
+    margin-bottom:18px;
 
 }
 .doc-header{
@@ -371,21 +396,31 @@ body{
 
 .doc-header h1{
 
-    font-size:48px;
+    font-size:46px;
 
-    margin-bottom:12px;
+    letter-spacing:-1px;
+
+    margin-bottom:16px;
 
 }
 
 .doc-header p{
 
-    color:var(--sub);
+    color:#777;
+
+    font-size:18px;
 
 }
 
 .doc-block h2{
 
-    color:var(--green);
+    color:#111;
+
+    font-size:30px;
+
+    font-weight:700;
+
+    margin-bottom:16px;
 
 }
 
@@ -406,13 +441,56 @@ body{
 
 }
 
-.doc-update{
+.doc-image{
 
-    margin-top:12px;
+    margin-top:24px;
 
-    color:var(--sub);
+    border-radius:24px;
 
-    font-size:14px;
+    overflow:hidden;
+
+    border:1px solid rgba(0,0,0,.06);
+
+    box-shadow:
+    0 10px 30px rgba(0,0,0,.04);
+
+}
+
+.doc-image{
+
+    max-width:760px;
+
+    margin:28px auto 0;
+
+    border-radius:28px;
+
+    overflow:hidden;
+
+    border:1px solid rgba(0,0,0,.05);
+
+    box-shadow:
+    0 20px 50px rgba(0,0,0,.06);
+
+    background:white;
+
+}
+
+.doc-image img{
+
+    width:100%;
+
+    display:block;
+
+}
+
+
+.app-shot{
+
+    max-width:120px;
+
+    border-radius:20px;
+
+    border:1px solid rgba(61,116,104,.08);
 
 }
 
@@ -479,6 +557,8 @@ body{
 
 }
 
+
+
 }
 
 </style>
@@ -525,7 +605,7 @@ L
 
     <div class="doc-tag">
 
-        Windows 教程
+    Windows 客户端指南 · 7 个步骤
 
     </div>
 
@@ -628,7 +708,7 @@ http://xxx.xxx.xxx:1234/cccddd
 
 <h2>
 
-⬇ 下载软件
+📥 下载客户端
 
 </h2>
 
@@ -656,6 +736,18 @@ https://0cm.lanzouq.com/xxxxx
 
 </p>
 
+<p>
+点击更多信息
+
+</p>
+
+
+<div class="doc-image">
+
+<img src="pic/dl1.png">
+
+</div>
+
 </div>
 
 
@@ -669,7 +761,7 @@ https://0cm.lanzouq.com/xxxxx
 
 <h2>
 
-📷 Windows 安全提示
+🛡 Windows 安全提示
 
 </h2>
 
@@ -697,14 +789,61 @@ Windows Defender SmartScreen 阻止运行。
 
 </div>
 
-<p>
+<div class="doc-image">
 
-然后继续安装即可。
-
-</p>
+<img src="pic/dl2.png">
 
 </div>
 
+<div class="code-box">
+
+→ Next
+
+</div>
+
+<div class="doc-image">
+
+<img src="pic/dl3.png">
+
+</div>
+
+<div class="code-box">
+
+→ Next
+
+</div>
+
+<div class="doc-image">
+
+<img src="pic/dl4.png">
+
+</div>
+
+<div class="code-box">
+
+→ Install
+
+</div>
+
+<div class="doc-image">
+
+<img src="pic/dl5.png">
+
+</div>
+
+<div class="code-box">
+
+→ 等待完成并点击next & finish
+
+</div>
+
+<div class="doc-image">
+
+<img src="pic/dl6.png">
+
+</div>
+
+</div>
 
 <div class="doc-block">
 <div class="step-number">
@@ -715,29 +854,48 @@ Windows Defender SmartScreen 阻止运行。
 
 <h2>
 
-⚙ 安装后配置
+⚙ Verge 初始化设置
 
 </h2>
 
 <ol>
 
-<li>打开 Clash Verge</li>
+<div class="code-box">
 
-<li>进入 Profiles</li>
+→ 打开 Clash Verge
 
-<li>点击 Import URL</li>
 
-<li>粘贴订阅地址</li>
+</div>
 
-<li>保存订阅</li>
+<div class="doc-image app-shot">
 
-<li>更新节点</li>
+<img src="pic/dl7.png">
 
-<li>选择节点</li>
+</div>
 
-<li>开启 System Proxy</li>
+<div class="code-box">
 
-<li>开启 TUN Mode</li>
+→ 进入 Settings 并点击设置图标
+
+</div>
+
+<div class="doc-image">
+
+<img src="pic/dl8.png">
+
+</div>
+
+<div class="code-box">
+
+→ 弹出界面以后， 按顺序点击图标，RESTART按钮 ，Back按钮
+
+</div>
+
+<div class="doc-image">
+
+<img src="pic/dl9.png">
+
+</div>
 
 </ol>
 
@@ -748,6 +906,56 @@ Windows Defender SmartScreen 阻止运行。
 <div class="step-number">
 
 06
+
+</div>
+
+<h2>
+
+🌐 添加网络节点
+
+</h2>
+
+<ol>
+
+<div class="code-box">
+
+→ ① 切换 Profiles → ②将 URL 粘贴到输入框 → ③ 点击 Import → ④ 出现节点列表
+
+</div>
+
+<div class="doc-image">
+
+<img src="pic/dl10.png">
+
+</div>
+
+<div class="doc-image">
+
+<img src="pic/dl11.png">
+
+</div>
+
+<div class="code-box">
+
+→ ① 进入 Settings → ② 开启 System Proxy → ③ 开启 Auto Launch
+
+</div>
+
+<div class="doc-image">
+
+<img src="pic/dl12.png">
+
+</div>
+
+</ol>
+
+</div>
+
+
+<div class="doc-block">
+<div class="step-number">
+
+07
 
 </div>
 
@@ -765,13 +973,13 @@ Windows Defender SmartScreen 阻止运行。
 
 <ul>
 
-<li>Google 可以访问</li>
+<li>🔍 Google 可以访问</li>
 
-<li>YouTube 可以访问</li>
+<li>📺 YouTube 可以访问</li>
 
-<li>Telegram 可以访问</li>
+<li>✈️ Telegram 可以访问</li>
 
-<li>Netflix 可以访问</li>
+<li>🎞️ Netflix 可以访问</li>
 
 </ul>
 
